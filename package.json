@@ -1,0 +1,60 @@
+{
+  "name": "joesfilechecker",
+  "displayName": "Joe's File Checker",
+  "description": "",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.100.0"
+  },
+  "repository": "https://github.com/MaximumLeet/joesfilechecker",
+  "license": "MIT",
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "joesfilechecker.helloWorld",
+        "title": "Hello World"
+      },
+      {
+        "command": "joesfilechecker.scanCurrentFile",
+        "title": "File Checker: Scan Current File"
+      }
+    ],
+    "configuration": {
+      "title": "Joe's File Checker",
+      "properties": {
+        "joesfilechecker.rules": {
+          "type": "array",
+          "description": "Define custom regex to search for.",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {"type": "string"},
+              "regex": {"type": "string"}
+            }
+          },
+          "default": [
+            
+          ]
+        }
+      }
+    }
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "pretest": "npm run lint",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.100.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "22.x",
+    "eslint": "^9.32.0",
+    "@vscode/test-cli": "^0.0.11",
+    "@vscode/test-electron": "^2.5.2"
+  }
+}
