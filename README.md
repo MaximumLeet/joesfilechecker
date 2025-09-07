@@ -20,7 +20,7 @@ Place your rules inside joesfilechecker.rules.
 
 ## Release Notes
 
-Users appreciate release notes as you update your extension.
+How embarrassing. I left the default message for release notes. Either way, I have no release notes. It's super useful for me, so hopefully it'll be super useful for you.
 
 ### 1.0.0
 
